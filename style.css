@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #4158D0;
+    background-image: linear-gradient(43deg, #4158D0 0%, #C850C0 46%, #FFCC70 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main Card */
+.box {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s;
+}
+
+/* Title */
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+    font-size: 2rem;
+    letter-spacing: -1px;
+}
+
+/* Input + Button Row */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Input Field */
+input {
+    flex-grow: 1;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 2px solid #eee;
+    background: #f9f9f9;
+    color: #333;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #C850C0;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(200, 80, 192, 0.1);
+}
+
+input::placeholder {
+    color: #aaa;
+}
+
+/* Add Button */
+button {
+    padding: 12px 25px;
+    border: none;
+    background: linear-gradient(45deg, #4158D0, #C850C0);
+    color: white;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(200, 80, 192, 0.3);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(200, 80, 192, 0.4);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Task List */
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+/* Each Task */
+li {
+    background: #fff;
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-left: 5px solid #C850C0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    animation: slideIn 0.3s ease forwards;
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateX(5px);
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #C850C0;
+    margin-right: 15px;
+}
+
+/* Task Text */
+li span {
+    flex-grow: 1;
+    font-size: 16px;
+    color: #444;
+    word-break: break-all;
+}
+
+/* Delete Button */
+.close {
+    background: #ffeff1;
+    color: #ff4757;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 10px;
+    padding: 0;
+    box-shadow: none;
+}
+
+.close:hover {
+    background: #ff4757;
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255, 71, 87, 0.4);
+}
+
+/* Completed Task Style */
+.completed {
+    opacity: 0.6;
+    background: #f4f4f4;
+    border-left-color: #ccc;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* Animation for New Tasks */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
